@@ -1,0 +1,8 @@
+{
+  "name": "Coco",
+  "short_name": "Coco",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#140d0a",
+  "theme_color": "#3b2318"
+}
